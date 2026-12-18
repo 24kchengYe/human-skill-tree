@@ -148,4 +148,5 @@ export const initialEdges: Edge[] = [
   { id: "e-ei-health", source: "05-emotional-intelligence", target: "06-health-wellness", style: { stroke: "#ec4899", strokeWidth: 1.5, opacity: 0.4 } },
   { id: "e-nego-finance", source: "05-negotiation-persuasion", target: "06-financial-literacy", style: { stroke: "#ec4899", strokeWidth: 1.5, opacity: 0.4 } },
   { id: "e-social-creative", source: "05-social-intelligence", target: "06-creativity-innovation", style: { stroke: "#ec4899", strokeWidth: 1.5, opacity: 0.4 } },
+  { id: "e-health-nutrition", source: "06-health-wellness", target: "06-nutrition-lab-literacy", style: { stroke: "#ec4899", strokeWidth: 1.5, opacity: 0.4 } },
 ];
